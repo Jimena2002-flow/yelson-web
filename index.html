@@ -8,92 +8,155 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Ministerios Yelso Gonzales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-    <!-- ================= HEADER / HERO ================= -->
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="logo">
+                <img href="#hero" class="logo-img" src="img/logo horizntal.png" alt="Logo Ministerios Yelso Gonzales">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#sobre">Inicio</a></li>
+                <li><a href="#musica">Música</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
     <header class="hero">
         <div class="hero-content">
-            <h1>Ministerios Yelso Gonzales</h1>
-            <p class="hero-subtitle">
-                Música cristiana • Fe • Esperanza • Perseverancia
-            </p>
 
-            <blockquote class="hero-quote">
-                “No tengas miedo, Dios sigue obrando”
-            </blockquote>
-
+        
             <div class="hero-buttons">
                 <a href="#musica" class="btn-primary">Escuchar música</a>
-                <a href="#videos" class="btn-secondary">Ver videos</a>
             </div>
+
+        <!-- TEXTO TYPEWRITER -->
+        <p class="hero-typewriter">
+            <span id="typewriter-text"></span>
+        </p>
         </div>
     </header>
 
-    <!-- ================= SOBRE EL MINISTERIO ================= -->
     <section id="sobre" class="section">
-        <h2>Sobre Yelso Gonzales</h2>
+        <div class="about-grid">
 
-        <p>
-            Yelso Gonzales es un cantante cristiano nicaragüense, actualmente residiendo en España.
+        <!-- Texto -->
+        <div class="about-text">
+            <h2>Biografia</h2>
+
+            <p class="autor-frase">
+            Yelso Gonzales es un cantante cristiano Hondureño, actualmente residiendo en España.
             Desde los 8 años pidió a Dios el don de poder cantar, iniciando así un llamado ministerial
             basado en la fe, la confianza en Dios y la perseverancia.
-        </p>
+            </p>
 
-        <p>
+            <p>
             Su caminar en la música cristiana ha estado marcado por la predicación de la Palabra de Dios,
             motivando especialmente a la juventud a no tener miedo, a vivir con disciplina y a confiar
             plenamente en el propósito divino.
-        </p>
+            </p>
 
-        <p>
+            <p>
             Dentro de su ministerio, su hermano <strong>Alfredo Gonzales</strong> ha sido una pieza clave,
             acompañándolo y fortaleciendo su servicio musical.
-        </p>
+            </p>
+        </div>
+
+        <!-- Foto -->
+        <div class="about-photo">
+            <img src="img/logo circular.png" alt="Yelso Gonzales">
+        </div>
+
+        </div>
     </section>
 
     <!-- ================= TRAYECTORIA ================= -->
-    <section class="section section-alt">
-        <h2>Trayectoria y Ministerio</h2>
+    <section id="testimonios" class="section">
+        <h2>Colaboraciones y Testimonios</h2>
 
-        <p>
-            Yelso Gonzales es considerado un referente de la música cristiana por su participación
-            y apertura en conciertos junto a reconocidos ministerios como:
-        </p>
+        <div class="timeline-horizontal">
 
-        <ul class="trayectoria-list">
-            <li>Tercer Cielo</li>
-            <li>Miel San Marcos</li>
-            <li>Renato Sánchez</li>
-            <li>Miguel Ángel Guerra</li>
-            <li>Tomás Ocampo</li>
-        </ul>
+            <div class="timeline-h-item">
+            <div class="timeline-h-dot"></div>
+            <div class="timeline-h-card">
+                <h3>Tercer Cielo</h3>
+                <img src="img/logo horizntal.png">
+                <p>Participación y apertura en conciertos junto al reconocido ministerio internacional.</p>
+            </div>
+            </div>
 
-        <p>
-            Destaca su colaboración musical <em>“Valle de Lágrimas”</em>, junto a Tomás Ocampo,
-            una obra ampliamente conocida dentro del ámbito cristiano.
-        </p>
+            <div class="timeline-h-item">
+            <div class="timeline-h-dot"></div>
+            <div class="timeline-h-card">
+                <h3>Miel San Marcos</h3>
+                <img src="img/logo horizntal.png">
+                <p>Colaboración en eventos cristianos de alto impacto espiritual.</p>
+            </div>
+            </div>
+
+            <div class="timeline-h-item">
+            <div class="timeline-h-dot"></div>
+            <div class="timeline-h-card">
+                <h3>Renato Sánchez</h3>
+                <img src="img/logo horizntal.png">
+                <p>Participación ministerial en conciertos y actividades evangelísticas.</p>
+            </div>
+            </div>
+
+            <div class="timeline-h-item">
+            <div class="timeline-h-dot"></div>
+            <div class="timeline-h-card">
+                <h3>Miguel Ángel Guerra</h3>
+                <img src="img/logo horizntal.png">
+                <p>Apoyo musical y colaboraciones en presentaciones especiales.</p>
+            </div>
+            </div>
+
+            <div class="timeline-h-item">
+            <div class="timeline-h-dot"></div>
+            <div class="timeline-h-card">
+                <h3>Tomás Ocampo</h3>
+                <img src="img/logo horizntal.png">
+                <p>Colaboración en el tema <em>“Valle de Lágrimas”</em>, una obra destacada del ministerio.</p>
+            </div>
+            </div>
+
+        </div>
     </section>
 
     <!-- ================= MUSICA ================= -->
     <section id="musica" class="section">
         <h2>Música</h2>
 
-        <p>
-            Escucha los sencillos y álbumes disponibles bajo el nombre
-            <strong>Ministerios Yelso Gonzales</strong>.
-        </p>
+        <div class="cards-grid">
 
-        <div class="iframe-container">
-            <!-- Reemplazar src con Spotify / SoundCloud -->
-            <iframe 
-                src=""
-                title="Música de Ministerios Yelso Gonzales"
-                loading="lazy"
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen"
-            ></iframe>
+            <div class="media-card">
+            <iframe src="https://open.spotify.com/embed/track/756duqspWIieyjn5nx3FSp"
+                allow="autoplay; clipboard-write; encrypted-media;"></iframe>
+            <h3>Escúchame</h3>
+            </div>
+
+            <div class="media-card">
+            <iframe src="https://open.spotify.com/embed/track/5e4ndNkgO8QWjhc2rVUDFo"
+                allow="autoplay; clipboard-write; encrypted-media;"></iframe>
+            <h3>Alabanza Viva</h3>
+            </div>
+
+            <div class="media-card">
+            <iframe src="https://open.spotify.com/embed/track/5e4ndNkgO8QWjhc2rVUDFo"
+                allow="autoplay; clipboard-write; encrypted-media;"></iframe>
+            <h3>Fe y Esperanza</h3>
+            </div>
+
         </div>
     </section>
 
@@ -101,36 +164,40 @@
     <section id="videos" class="section section-alt">
         <h2>Videos</h2>
 
-        <div class="videos-grid">
-            <div class="iframe-container">
-                <iframe 
-                    src=""
-                    title="Video musical de Yelso Gonzales"
-                    loading="lazy"
-                    allowfullscreen
-                ></iframe>
+        <div class="cards-grid">
+
+            <div class="media-card">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Szz8KVTYF4k?si=pztZ8SGhUFIwXlRm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3>En Vivo</h3>
             </div>
 
-            <div class="iframe-container">
-                <iframe 
-                    src=""
-                    title="Ministerio en vivo Yelso Gonzales"
-                    loading="lazy"
-                    allowfullscreen
-                ></iframe>
+            <div class="media-card">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/kifIh1TCny0?si=PlReXzQAcZf-d81A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3>Testimonio</h3>
             </div>
+
+            <div class="media-card">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/kifIh1TCny0?si=PlReXzQAcZf-d81A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3>Ministerio</h3>
+            </div>
+
         </div>
     </section>
 
     <!-- ================= MENSAJE A LA JUVENTUD ================= -->
-    <section class="section">
-        <h2>Mensaje a la Juventud</h2>
+    <section class="section mensaje-juventud">
 
-        <p>
-            “No tengan miedo, el miedo es solo un obstáculo. Con disciplina, perseverancia
-            y confianza en Dios, todo propósito puede cumplirse.”
+        <p class="frase-destacada">
+            “No tengan miedo, el miedo es solo un obstáculo.  
+            Con disciplina, perseverancia y confianza en Dios,  
+            todo propósito puede cumplirse.”
         </p>
+
+        <span class="autor-frase">
+            — Ministerios Yelso Gonzales
+        </span>
     </section>
+
 
     <!-- ================= REDES SOCIALES ================= -->
     <section class="section section-alt">
